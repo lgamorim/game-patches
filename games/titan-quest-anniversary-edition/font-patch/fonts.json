@@ -1,0 +1,5 @@
+{
+  "font": "fonts/OpenSans[wdth,wght].ttf",
+  "variations": {"wdth": 87.5},
+  "scale": "fit"
+}
